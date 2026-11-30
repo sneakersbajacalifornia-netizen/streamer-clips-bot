@@ -1,32 +1,32 @@
 [
   {
-    "score": 53.23,
+    "score": 55.63,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MKNWMHBN9E9QDDDGGP635A",
-      "streamer": "RDJavi",
-      "title": "las lobas el 1 de enero",
-      "url": "https://clips.kick.com/clips/f0/clip_01M8MKNWMHBN9E9QDDDGGP635A/master.m3u8",
-      "created_at": "2026-11-29T21:34:57.522762+00:00",
-      "views": 3,
-      "duration_seconds": 30,
+      "source_id": "clip_01M8N6HHKZVG8RTC6B7AB7MFJG",
+      "streamer": "Peereira7",
+      "title": "La tensión",
+      "url": "https://clips.kick.com/clips/ce/clip_01M8N6HHKZVG8RTC6B7AB7MFJG/master.m3u8",
+      "created_at": "2026-11-30T03:05:02.581678+00:00",
+      "views": 17,
+      "duration_seconds": 18,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "rdjavi"
+        "kick_slug": "peereira7"
       }
     }
   },
   {
-    "score": 52.19,
+    "score": 53.11,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MFMVF1DZQ2ZJGE3JBFHGKZ",
+      "source_id": "clip_01M8N5N7M5JNHAJB2D15AC8V25",
       "streamer": "WestCOL",
-      "title": "Leandro se transforma jajaja",
-      "url": "https://clips.kick.com/clips/70/clip_01M8MFMVF1DZQ2ZJGE3JBFHGKZ/master.m3u8",
-      "created_at": "2026-11-29T20:24:08.537114+00:00",
+      "title": "ishodnik",
+      "url": "https://clips.kick.com/clips/d5/clip_01M8N5N7M5JNHAJB2D15AC8V25/master.m3u8",
+      "created_at": "2026-11-30T02:50:28.362848+00:00",
       "views": 4,
-      "duration_seconds": 24,
+      "duration_seconds": 50,
       "rights_status": "unknown",
       "metadata": {
         "kick_slug": "westcol"
@@ -34,135 +34,152 @@
     }
   },
   {
-    "score": 52.11,
+    "score": 52.48,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MKTNDX26FX3KBJJVR1VBZ8",
+      "source_id": "clip_01M8N1J1WR9SF6W5XJ63YXRVXA",
       "streamer": "Peereira7",
-      "title": "jajajja",
-      "url": "https://clips.kick.com/clips/39/clip_01M8MKTNDX26FX3KBJJVR1VBZ8/master.m3u8",
-      "created_at": "2026-11-29T21:38:55.781749+00:00",
+      "title": "calvo se mata",
+      "url": "https://clips.kick.com/clips/83/clip_01M8N1J1WR9SF6W5XJ63YXRVXA/master.m3u8",
+      "created_at": "2026-11-30T01:37:18.536828+00:00",
+      "views": 7,
+      "duration_seconds": 16,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "peereira7"
+      }
+    }
+  },
+  {
+    "score": 52.17,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N437T94TJBNCG7N2R0XE97",
+      "streamer": "WestCOL",
+      "title": "tt",
+      "url": "https://clips.kick.com/clips/06/clip_01M8N437T94TJBNCG7N2R0XE97/master.m3u8",
+      "created_at": "2026-11-30T02:23:03.966371+00:00",
+      "views": 3,
+      "duration_seconds": 32,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
+    "score": 51.8,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N4F35PCRVGY2HVHTA725VS",
+      "streamer": "WestCOL",
+      "title": "Sami le da un regalo a Westcol",
+      "url": "https://clips.kick.com/clips/83/clip_01M8N4F35PCRVGY2HVHTA725VS/master.m3u8",
+      "created_at": "2026-11-30T02:29:38.957229+00:00",
+      "views": 2,
+      "duration_seconds": 36,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
+    "score": 51.7,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N67GXFFHGVD32FEHDGRC5W",
+      "streamer": "MrStivenTC",
+      "title": "tc",
+      "url": "https://clips.kick.com/clips/ff/clip_01M8N67GXFFHGVD32FEHDGRC5W/playlist.m3u8",
+      "created_at": "2026-11-30T02:59:04.901219+00:00",
+      "views": 0,
+      "duration_seconds": 29,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 51.68,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N67F02W0KVSV7JYQDSC349",
+      "streamer": "MrStivenTC",
+      "title": "zjj",
+      "url": "https://clips.kick.com/clips/7f/clip_01M8N67F02W0KVSV7JYQDSC349/playlist.m3u8",
+      "created_at": "2026-11-30T02:58:33.848326+00:00",
+      "views": 1,
+      "duration_seconds": 29,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 51.67,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N667PWH2D9GG7RC3G62NWG",
+      "streamer": "MrStivenTC",
+      "title": "ccc",
+      "url": "https://clips.kick.com/clips/d6/clip_01M8N667PWH2D9GG7RC3G62NWG/playlist.m3u8",
+      "created_at": "2026-11-30T02:58:00.534191+00:00",
+      "views": 0,
+      "duration_seconds": 32,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 51.67,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N663HQBYK423R2YMFJZ274",
+      "streamer": "MrStivenTC",
+      "title": "sk",
+      "url": "https://clips.kick.com/clips/bf/clip_01M8N663HQBYK423R2YMFJZ274/playlist.m3u8",
+      "created_at": "2026-11-30T02:57:49.995718+00:00",
       "views": 0,
       "duration_seconds": 35,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "peereira7"
+        "kick_slug": "mrstiventc"
       }
     }
   },
   {
-    "score": 52.07,
+    "score": 51.67,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MKR0VTPKB3KYN8SE723HK8",
+      "source_id": "clip_01M8N661HDSXVSWWH3J2W13C4A",
+      "streamer": "MrStivenTC",
+      "title": "mr stiven",
+      "url": "https://clips.kick.com/clips/40/clip_01M8N661HDSXVSWWH3J2W13C4A/playlist.m3u8",
+      "created_at": "2026-11-30T02:57:48.368208+00:00",
+      "views": 0,
+      "duration_seconds": 49,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 51.66,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N3ZYH5XMYYS2GF9SC029C8",
       "streamer": "WestCOL",
-      "title": "chiarallegandoalstream",
-      "url": "https://clips.kick.com/clips/ad/clip_01M8MKR0VTPKB3KYN8SE723HK8/master.m3u8",
-      "created_at": "2026-11-29T21:36:42.433626+00:00",
-      "views": 1,
-      "duration_seconds": 23,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 51.99,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MG5690GGYHQCYKEHT3BZ75",
-      "streamer": "WestCOL",
-      "title": "billancico",
-      "url": "https://clips.kick.com/clips/99/clip_01M8MG5690GGYHQCYKEHT3BZ75/master.m3u8",
-      "created_at": "2026-11-29T20:33:26.098131+00:00",
-      "views": 3,
-      "duration_seconds": 27,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 51.97,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MKFXFY3478DHBRDQEX6T07",
-      "streamer": "Peereira7",
-      "title": "pepe",
-      "url": "https://clips.kick.com/clips/97/clip_01M8MKFXFY3478DHBRDQEX6T07/master.m3u8",
-      "created_at": "2026-11-29T21:31:49.747301+00:00",
-      "views": 1,
-      "duration_seconds": 30,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "peereira7"
-      }
-    }
-  },
-  {
-    "score": 51.7,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MJSEYX4TY32015NRZ602E7",
-      "streamer": "Peereira7",
-      "title": "ajajajaajaj",
-      "url": "https://clips.kick.com/clips/d0/clip_01M8MJSEYX4TY32015NRZ602E7/master.m3u8",
-      "created_at": "2026-11-29T21:19:06.890705+00:00",
-      "views": 1,
-      "duration_seconds": 40,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "peereira7"
-      }
-    }
-  },
-  {
-    "score": 51.7,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MJS3E5C14T2T3BPHCYEYQS",
-      "streamer": "Peereira7",
-      "title": "radio marruecos se despide",
-      "url": "https://clips.kick.com/clips/e1/clip_01M8MJS3E5C14T2T3BPHCYEYQS/master.m3u8",
-      "created_at": "2026-11-29T21:18:52.331281+00:00",
-      "views": 1,
-      "duration_seconds": 28,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "peereira7"
-      }
-    }
-  },
-  {
-    "score": 51.62,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MGH2MPM6QF1KNB05QBNN4T",
-      "streamer": "RDJavi",
-      "title": "jjajajajaj",
-      "url": "https://clips.kick.com/clips/bd/clip_01M8MGH2MPM6QF1KNB05QBNN4T/master.m3u8",
-      "created_at": "2026-11-29T20:40:16.251470+00:00",
+      "title": "Leandro Dice como quiere una  novia",
+      "url": "https://clips.kick.com/clips/9e/clip_01M8N3ZYH5XMYYS2GF9SC029C8/master.m3u8",
+      "created_at": "2026-11-30T02:22:30.381236+00:00",
       "views": 2,
-      "duration_seconds": 30,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "rdjavi"
-      }
-    }
-  },
-  {
-    "score": 51.41,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MHZ2ER8TBE5N4PAEZHAVSX",
-      "streamer": "WestCOL",
-      "title": "misprimosyyoel24",
-      "url": "https://clips.kick.com/clips/32/clip_01M8MHZ2ER8TBE5N4PAEZHAVSX/master.m3u8",
-      "created_at": "2026-11-29T21:04:48.931915+00:00",
-      "views": 1,
-      "duration_seconds": 23,
+      "duration_seconds": 29,
       "rights_status": "unknown",
       "metadata": {
         "kick_slug": "westcol"
@@ -170,83 +187,66 @@
     }
   },
   {
-    "score": 51.29,
+    "score": 51.64,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MHJG8VKZPZTX6V1GAKWQ6F",
-      "streamer": "Peereira7",
-      "title": "pereira confunde a la traductora con dafnevicente",
-      "url": "https://clips.kick.com/clips/f8/clip_01M8MHJG8VKZPZTX6V1GAKWQ6F/master.m3u8",
-      "created_at": "2026-11-29T20:58:32.304697+00:00",
-      "views": 1,
-      "duration_seconds": 13,
+      "source_id": "clip_01M8N631TP8F6J9JJY8307CCPM",
+      "streamer": "MrStivenTC",
+      "title": "aaa",
+      "url": "https://clips.kick.com/clips/bc/clip_01M8N631TP8F6J9JJY8307CCPM/playlist.m3u8",
+      "created_at": "2026-11-30T02:56:19.938951+00:00",
+      "views": 0,
+      "duration_seconds": 35,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "peereira7"
+        "kick_slug": "mrstiventc"
       }
     }
   },
   {
-    "score": 51.24,
+    "score": 51.64,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MDWZ4XADH7KK8Z7TSA3QGG",
+      "source_id": "clip_01M8N633BTAVJVQ09MVZH59R1G",
+      "streamer": "MrStivenTC",
+      "title": "tc",
+      "url": "https://clips.kick.com/clips/30/clip_01M8N633BTAVJVQ09MVZH59R1G/playlist.m3u8",
+      "created_at": "2026-11-30T02:56:19.718858+00:00",
+      "views": 0,
+      "duration_seconds": 34,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 51.64,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N635ZCGRJSG111CJQFH3JF",
+      "streamer": "MrStivenTC",
+      "title": "tc",
+      "url": "https://clips.kick.com/clips/64/clip_01M8N635ZCGRJSG111CJQFH3JF/playlist.m3u8",
+      "created_at": "2026-11-30T02:56:19.715605+00:00",
+      "views": 0,
+      "duration_seconds": 36,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 51.64,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N2M2BG5YTRHKKE6B3NMWKF",
       "streamer": "WestCOL",
-      "title": "Michel bunny JAJAJAJA",
-      "url": "https://clips.kick.com/clips/22/clip_01M8MDWZ4XADH7KK8Z7TSA3QGG/master.m3u8",
-      "created_at": "2026-11-29T19:55:15.819296+00:00",
+      "title": "parcero",
+      "url": "https://clips.kick.com/clips/d2/clip_01M8N2M2BG5YTRHKKE6B3NMWKF/master.m3u8",
+      "created_at": "2026-11-30T01:56:09.972941+00:00",
       "views": 3,
-      "duration_seconds": 45,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 51.12,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MDJTSJ2MQ7BP164NFKH5FT",
-      "streamer": "WestCOL",
-      "title": "se caga",
-      "url": "https://clips.kick.com/clips/83/clip_01M8MDJTSJ2MQ7BP164NFKH5FT/master.m3u8",
-      "created_at": "2026-11-29T19:48:59.704336+00:00",
-      "views": 3,
-      "duration_seconds": 21,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 50.9,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MEAJDVAR7BFF35XQCBX4NT",
-      "streamer": "WestCOL",
-      "title": "Las promotoras JAJAJAJJAJA",
-      "url": "https://clips.kick.com/clips/3f/clip_01M8MEAJDVAR7BFF35XQCBX4NT/master.m3u8",
-      "created_at": "2026-11-29T20:03:16.389442+00:00",
-      "views": 2,
-      "duration_seconds": 30,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 50.66,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MFSWBJCSZ49MWQGS33V533",
-      "streamer": "WestCOL",
-      "title": "Leandro se transforma ajjajaj",
-      "url": "https://clips.kick.com/clips/e3/clip_01M8MFSWBJCSZ49MWQGS33V533/master.m3u8",
-      "created_at": "2026-11-29T20:27:04.032520+00:00",
-      "views": 1,
       "duration_seconds": 15,
       "rights_status": "unknown",
       "metadata": {
@@ -255,271 +255,33 @@
     }
   },
   {
-    "score": 50.65,
+    "score": 51.63,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MDGW5E6RKXMMMTGF9YQ255",
-      "streamer": "WestCOL",
-      "title": "Michel Bunny JAJAJAJAJ",
-      "url": "https://clips.kick.com/clips/4b/clip_01M8MDGW5E6RKXMMMTGF9YQ255/master.m3u8",
-      "created_at": "2026-11-29T19:50:23.184266+00:00",
-      "views": 2,
-      "duration_seconds": 38,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 50.61,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MDKW55S1WH9F8S41KKDKRG",
-      "streamer": "WestCOL",
-      "title": "mi colombia",
-      "url": "https://clips.kick.com/clips/d9/clip_01M8MDKW55S1WH9F8S41KKDKRG/master.m3u8",
-      "created_at": "2026-11-29T19:48:32.119592+00:00",
-      "views": 2,
-      "duration_seconds": 30,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 50.57,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MFHM157NJZ9GBRTDEPR9SJ",
-      "streamer": "WestCOL",
-      "title": "uy uy no asi",
-      "url": "https://clips.kick.com/clips/b5/clip_01M8MFHM157NJZ9GBRTDEPR9SJ/master.m3u8",
-      "created_at": "2026-11-29T20:22:33.315417+00:00",
-      "views": 1,
-      "duration_seconds": 15,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 50.56,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MDEC3GW1RXKN3EXGANN46T",
-      "streamer": "WestCOL",
-      "title": "brutal",
-      "url": "https://clips.kick.com/clips/cd/clip_01M8MDEC3GW1RXKN3EXGANN46T/master.m3u8",
-      "created_at": "2026-11-29T19:45:50.505528+00:00",
-      "views": 2,
-      "duration_seconds": 30,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 50.48,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MD3ZWAEZWACPE35WPXDRP5",
-      "streamer": "WestCOL",
-      "title": "Michel Bunny JAJAJAJA",
-      "url": "https://clips.kick.com/clips/64/clip_01M8MD3ZWAEZWACPE35WPXDRP5/master.m3u8",
-      "created_at": "2026-11-29T19:41:49.142522+00:00",
-      "views": 2,
-      "duration_seconds": 35,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 50.4,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MCY8DSQ86SV6TE0Q1E68E9",
-      "streamer": "WestCOL",
-      "title": "grosero",
-      "url": "https://clips.kick.com/clips/23/clip_01M8MCY8DSQ86SV6TE0Q1E68E9/master.m3u8",
-      "created_at": "2026-11-29T19:37:19.992155+00:00",
-      "views": 2,
-      "duration_seconds": 31,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    }
-  },
-  {
-    "score": 49.87,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MDG9ZH9BC4GMCJ1VWTXCGF",
-      "streamer": "Peereira7",
-      "title": "mmmm",
-      "url": "https://clips.kick.com/clips/1e/clip_01M8MDG9ZH9BC4GMCJ1VWTXCGF/master.m3u8",
-      "created_at": "2026-11-29T19:46:45.387075+00:00",
-      "views": 1,
-      "duration_seconds": 30,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "peereira7"
-      }
-    }
-  },
-  {
-    "score": 49.77,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MD4V7XB4340JK4STAFH3EV",
-      "streamer": "RDJavi",
-      "title": "versículo del día de hoy amén",
-      "url": "https://clips.kick.com/clips/ee/clip_01M8MD4V7XB4340JK4STAFH3EV/master.m3u8",
-      "created_at": "2026-11-29T19:41:24.486106+00:00",
-      "views": 1,
-      "duration_seconds": 54,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "rdjavi"
-      }
-    }
-  },
-  {
-    "score": 49.73,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MCZBZAPNXKWM2FQDDS0YTD",
+      "source_id": "clip_01M8N62CAMKWZ2P6DW6JXSMN2H",
       "streamer": "MrStivenTC",
-      "title": "mr",
-      "url": "https://clips.kick.com/clips/03/clip_01M8MCZBZAPNXKWM2FQDDS0YTD/playlist.m3u8",
-      "created_at": "2026-11-29T19:39:15.146246+00:00",
-      "views": 0,
-      "duration_seconds": 48,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    }
-  },
-  {
-    "score": 49.45,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MC6C4SSK1W3SWAK58FC68E",
-      "streamer": "RDJavi",
-      "title": "Mamal",
-      "url": "https://clips.kick.com/clips/f4/clip_01M8MC6C4SSK1W3SWAK58FC68E/master.m3u8",
-      "created_at": "2026-11-29T19:24:53.163016+00:00",
-      "views": 1,
-      "duration_seconds": 45,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "rdjavi"
-      }
-    }
-  },
-  {
-    "score": 48.99,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M714XZ6J1M2T2E4QWX9SMA",
-      "streamer": "RDJavi",
-      "title": "Atg",
-      "url": "https://clips.kick.com/clips/9d/clip_01M8M714XZ6J1M2T2E4QWX9SMA/master.m3u8",
-      "created_at": "2026-11-29T17:54:09.311436+00:00",
-      "views": 3,
-      "duration_seconds": 26,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "rdjavi"
-      }
-    }
-  },
-  {
-    "score": 48.9,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M49AR20E4CD6DYGVRJB902",
-      "streamer": "RDJavi",
-      "title": "troleamos a RDjavi🤣",
-      "url": "https://clips.kick.com/clips/89/clip_01M8M49AR20E4CD6DYGVRJB902/master.m3u8",
-      "created_at": "2026-11-29T17:08:27.421225+00:00",
-      "views": 5,
-      "duration_seconds": 54,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "rdjavi"
-      }
-    }
-  },
-  {
-    "score": 48.84,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M8524RW7VWTAVFFDP9EFN3",
-      "streamer": "MrStivenTC",
-      "title": "el lider siendo bueno",
-      "url": "https://clips.kick.com/clips/9c/clip_01M8M8524RW7VWTAVFFDP9EFN3/playlist.m3u8",
-      "created_at": "2026-11-29T18:13:20.293104+00:00",
-      "views": 2,
-      "duration_seconds": 31,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    }
-  },
-  {
-    "score": 48.79,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MA6ZGQSNF4VZHB59PE8SP4",
-      "streamer": "Spreen",
-      "title": "sdfsdfaasdada",
-      "url": "https://clips.kick.com/clips/c5/clip_01M8MA6ZGQSNF4VZHB59PE8SP4/master.m3u8",
-      "created_at": "2026-11-29T18:49:05.172035+00:00",
+      "title": "tc",
+      "url": "https://clips.kick.com/clips/fa/clip_01M8N62CAMKWZ2P6DW6JXSMN2H/playlist.m3u8",
+      "created_at": "2026-11-30T02:55:52.872498+00:00",
       "views": 0,
       "duration_seconds": 46,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "spreen"
+        "kick_slug": "mrstiventc"
       }
     }
   },
   {
-    "score": 48.77,
+    "score": 51.59,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MA5E9XY1G5ZVE3MHKGZH90",
-      "streamer": "Spreen",
-      "title": "xcvxcv",
-      "url": "https://clips.kick.com/clips/6c/clip_01M8MA5E9XY1G5ZVE3MHKGZH90/master.m3u8",
-      "created_at": "2026-11-29T18:48:25.420115+00:00",
-      "views": 0,
-      "duration_seconds": 50,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "spreen"
-      }
-    }
-  },
-  {
-    "score": 48.74,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M1FSK7ET68BT6DRP1PXQTD",
+      "source_id": "clip_01M8N5XBAFY8XA9PSNEFTGWEBG",
       "streamer": "Peereira7",
-      "title": "el nudillo",
-      "url": "https://clips.kick.com/clips/d0/clip_01M8M1FSK7ET68BT6DRP1PXQTD/master.m3u8",
-      "created_at": "2026-11-29T16:17:08.815769+00:00",
-      "views": 8,
-      "duration_seconds": 40,
+      "title": "free calvo",
+      "url": "https://clips.kick.com/clips/5f/clip_01M8N5XBAFY8XA9PSNEFTGWEBG/master.m3u8",
+      "created_at": "2026-11-30T02:53:54.342053+00:00",
+      "views": 1,
+      "duration_seconds": 35,
       "rights_status": "unknown",
       "metadata": {
         "kick_slug": "peereira7"
@@ -527,36 +289,155 @@
     }
   },
   {
-    "score": 48.69,
+    "score": 51.48,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8M9XDNQGKJ7J7SD1ECHP5QN",
-      "streamer": "Peereira7",
-      "title": "pepe presidente y vendedor",
-      "url": "https://clips.kick.com/clips/f8/clip_01M8M9XDNQGKJ7J7SD1ECHP5QN/master.m3u8",
-      "created_at": "2026-11-29T18:43:59.568172+00:00",
-      "views": 0,
-      "duration_seconds": 15,
+      "source_id": "clip_01M8N5MAT78V1DPFG550EX6H8B",
+      "streamer": "WestCOL",
+      "title": "leandro?",
+      "url": "https://clips.kick.com/clips/b0/clip_01M8N5MAT78V1DPFG550EX6H8B/master.m3u8",
+      "created_at": "2026-11-30T02:48:40.556392+00:00",
+      "views": 1,
+      "duration_seconds": 29,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "peereira7"
+        "kick_slug": "westcol"
       }
     }
   },
   {
-    "score": 48.64,
+    "score": 51.44,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8M9Q9FKRYYS7BYDRRF3W8A2",
-      "streamer": "Spreen",
-      "title": "dfgdfg",
-      "url": "https://clips.kick.com/clips/68/clip_01M8M9Q9FKRYYS7BYDRRF3W8A2/master.m3u8",
-      "created_at": "2026-11-29T18:41:18.908928+00:00",
-      "views": 0,
+      "source_id": "clip_01M8MSD8YK62ZWR73W31T2435N",
+      "streamer": "Peereira7",
+      "title": "x2",
+      "url": "https://clips.kick.com/clips/1a/clip_01M8MSD8YK62ZWR73W31T2435N/master.m3u8",
+      "created_at": "2026-11-29T23:14:54.056103+00:00",
+      "views": 19,
       "duration_seconds": 30,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "spreen"
+        "kick_slug": "peereira7"
+      }
+    }
+  },
+  {
+    "score": 51.3,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N53E9FZS6EZXGQ41GMEAYY",
+      "streamer": "WestCOL",
+      "title": "Se le meten a la casa de Jason y golpean a Lucia",
+      "url": "https://clips.kick.com/clips/42/clip_01M8N53E9FZS6EZXGQ41GMEAYY/master.m3u8",
+      "created_at": "2026-11-30T02:39:51.864798+00:00",
+      "views": 1,
+      "duration_seconds": 30,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
+    "score": 51.22,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N2VGJTVB8PVXCH7XV9Y13A",
+      "streamer": "WestCOL",
+      "title": "jajaj",
+      "url": "https://clips.kick.com/clips/df/clip_01M8N2VGJTVB8PVXCH7XV9Y13A/master.m3u8",
+      "created_at": "2026-11-30T02:00:13.791386+00:00",
+      "views": 2,
+      "duration_seconds": 41,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
+    "score": 51.17,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N4QTCSFW5BC2CKMK9Q9MH2",
+      "streamer": "WestCOL",
+      "title": "...",
+      "url": "https://clips.kick.com/clips/f2/clip_01M8N4QTCSFW5BC2CKMK9Q9MH2/master.m3u8",
+      "created_at": "2026-11-30T02:32:57.271089+00:00",
+      "views": 1,
+      "duration_seconds": 15,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
+    "score": 50.71,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N3EASERZC41T5DWMSHQCM1",
+      "streamer": "Peereira7",
+      "title": "k",
+      "url": "https://clips.kick.com/clips/71/clip_01M8N3EASERZC41T5DWMSHQCM1/master.m3u8",
+      "created_at": "2026-11-30T02:10:19.690181+00:00",
+      "views": 1,
+      "duration_seconds": 14,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "peereira7"
+      }
+    }
+  },
+  {
+    "score": 50.69,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N3AA4NGFYQJZKV3BRTE582",
+      "streamer": "WestCOL",
+      "title": "chanty rios",
+      "url": "https://clips.kick.com/clips/a2/clip_01M8N3AA4NGFYQJZKV3BRTE582/master.m3u8",
+      "created_at": "2026-11-30T02:09:00.010341+00:00",
+      "views": 1,
+      "duration_seconds": 46,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
+    "score": 50.41,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N2HNGBA4P85G6H4FMDRR51",
+      "streamer": "Peereira7",
+      "title": "jaajajja",
+      "url": "https://clips.kick.com/clips/79/clip_01M8N2HNGBA4P85G6H4FMDRR51/master.m3u8",
+      "created_at": "2026-11-30T01:54:41.264359+00:00",
+      "views": 1,
+      "duration_seconds": 18,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "peereira7"
+      }
+    }
+  },
+  {
+    "score": 48.65,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MX72GECHYCV6VSMRYTNH98",
+      "streamer": "RDJavi",
+      "title": "RD JAVI",
+      "url": "https://clips.kick.com/clips/c3/clip_01M8MX72GECHYCV6VSMRYTNH98/master.m3u8",
+      "created_at": "2026-11-30T00:22:13.887706+00:00",
+      "views": 1,
+      "duration_seconds": 40,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
       }
     }
   },
@@ -569,7 +450,7 @@
       "title": "EL ATAQUEEE!!!",
       "url": "https://www.twitch.tv/rubius/clip/GrotesqueElatedWormDuDudu-NUHHNeQ59CwJGqbV",
       "created_at": "2022-04-03T21:00:47+00:00",
-      "views": 773846,
+      "views": 773895,
       "duration_seconds": 50,
       "rights_status": "unknown",
       "metadata": {
@@ -578,16 +459,16 @@
     }
   },
   {
-    "score": 48.53,
+    "score": 48.33,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8M360E45XP23WTRT7C4FGA2",
+      "source_id": "clip_01M8MT12B8YRZN8GWBRV80HFAA",
       "streamer": "RDJavi",
-      "title": "clip 4",
-      "url": "https://clips.kick.com/clips/b0/clip_01M8M360E45XP23WTRT7C4FGA2/master.m3u8",
-      "created_at": "2026-11-29T16:47:01.486343+00:00",
-      "views": 5,
-      "duration_seconds": 35,
+      "title": "…",
+      "url": "https://clips.kick.com/clips/40/clip_01M8MT12B8YRZN8GWBRV80HFAA/master.m3u8",
+      "created_at": "2026-11-29T23:25:30.485361+00:00",
+      "views": 2,
+      "duration_seconds": 40,
       "rights_status": "unknown",
       "metadata": {
         "kick_slug": "rdjavi"
@@ -595,53 +476,104 @@
     }
   },
   {
-    "score": 48.42,
+    "score": 48.16,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8M91SMT0130Y8T7EY5ND53S",
-      "streamer": "MrStivenTC",
-      "title": "aa",
-      "url": "https://clips.kick.com/clips/b0/clip_01M8M91SMT0130Y8T7EY5ND53S/playlist.m3u8",
-      "created_at": "2026-11-29T18:29:17.889998+00:00",
-      "views": 0,
-      "duration_seconds": 55,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    }
-  },
-  {
-    "score": 48.18,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M4CVW3GECJCX5VMHTC6VR6",
-      "streamer": "JuanSGuarnizo",
-      "title": "wq",
-      "url": "https://clips.kick.com/clips/c3/clip_01M8M4CVW3GECJCX5VMHTC6VR6/master.m3u8",
-      "created_at": "2026-11-29T17:07:39.054837+00:00",
-      "views": 3,
+      "source_id": "clip_01M8MKNWMHBN9E9QDDDGGP635A",
+      "streamer": "RDJavi",
+      "title": "las lobas el 1 de enero",
+      "url": "https://clips.kick.com/clips/f0/clip_01M8MKNWMHBN9E9QDDDGGP635A/master.m3u8",
+      "created_at": "2026-11-29T21:34:57.522762+00:00",
+      "views": 7,
       "duration_seconds": 30,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "juansguarnizo"
+        "kick_slug": "rdjavi"
       }
     }
   },
   {
-    "score": 47.97,
+    "score": 47.78,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8M7MK53MG7JQDTTHN5YVDZW",
-      "streamer": "MrStivenTC",
-      "title": "Si",
-      "url": "https://clips.kick.com/clips/62/clip_01M8M7MK53MG7JQDTTHN5YVDZW/playlist.m3u8",
-      "created_at": "2026-11-29T18:04:17.787614+00:00",
-      "views": 0,
-      "duration_seconds": 41,
+      "source_id": "clip_01M8MTGMMHV2FXEGK30EMSHES6",
+      "streamer": "RDJavi",
+      "title": "ayu andy",
+      "url": "https://clips.kick.com/clips/c1/clip_01M8MTGMMHV2FXEGK30EMSHES6/master.m3u8",
+      "created_at": "2026-11-29T23:33:55.861049+00:00",
+      "views": 1,
+      "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "mrstiventc"
+        "kick_slug": "rdjavi"
+      }
+    }
+  },
+  {
+    "score": 47.77,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MTFF8JVJWGC0SZSG9DVRJA",
+      "streamer": "RDJavi",
+      "title": "duro",
+      "url": "https://clips.kick.com/clips/0d/clip_01M8MTFF8JVJWGC0SZSG9DVRJA/master.m3u8",
+      "created_at": "2026-11-29T23:33:24.739903+00:00",
+      "views": 1,
+      "duration_seconds": 30,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
+      }
+    }
+  },
+  {
+    "score": 47.75,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MTDFJA7PCG463FS7F357HD",
+      "streamer": "RDJavi",
+      "title": "aaa",
+      "url": "https://clips.kick.com/clips/9c/clip_01M8MTDFJA7PCG463FS7F357HD/master.m3u8",
+      "created_at": "2026-11-29T23:32:21.223722+00:00",
+      "views": 1,
+      "duration_seconds": 22,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
+      }
+    }
+  },
+  {
+    "score": 47.74,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MTCJ2TQAHTF1ZKP98DK30G",
+      "streamer": "RDJavi",
+      "title": "aaay",
+      "url": "https://clips.kick.com/clips/78/clip_01M8MTCJ2TQAHTF1ZKP98DK30G/master.m3u8",
+      "created_at": "2026-11-29T23:31:45.198259+00:00",
+      "views": 1,
+      "duration_seconds": 28,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
+      }
+    }
+  },
+  {
+    "score": 47.71,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MT93C4YDZK29KC2CC67FF5",
+      "streamer": "RDJavi",
+      "title": "kk",
+      "url": "https://clips.kick.com/clips/9c/clip_01M8MT93C4YDZK29KC2CC67FF5/master.m3u8",
+      "created_at": "2026-11-29T23:29:51.075885+00:00",
+      "views": 1,
+      "duration_seconds": 42,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
       }
     }
   },
@@ -654,7 +586,7 @@
       "title": "Te imaginas que lo mato con esto tio? :v",
       "url": "https://www.twitch.tv/auronplay/clip/DullGracefulTireTriHard-EmVV5Elb-_pQGrej",
       "created_at": "2023-10-12T20:31:39+00:00",
-      "views": 473050,
+      "views": 473062,
       "duration_seconds": 25,
       "rights_status": "unknown",
       "metadata": {
@@ -663,31 +595,14 @@
     }
   },
   {
-    "score": 47.56,
+    "score": 47.69,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8M28QNTSYPC7DRAZ1MHPJM6",
+      "source_id": "clip_01M8MT7R079Y2W6Z5GFBZDBESX",
       "streamer": "RDJavi",
-      "title": "clip 3",
-      "url": "https://clips.kick.com/clips/50/clip_01M8M28QNTSYPC7DRAZ1MHPJM6/master.m3u8",
-      "created_at": "2026-11-29T16:30:48.885892+00:00",
-      "views": 3,
-      "duration_seconds": 39,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "rdjavi"
-      }
-    }
-  },
-  {
-    "score": 47.33,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M5HT7W1DN42G414ZDBTJJF",
-      "streamer": "RDJavi",
-      "title": "El diablooo",
-      "url": "https://clips.kick.com/clips/f1/clip_01M8M5HT7W1DN42G414ZDBTJJF/master.m3u8",
-      "created_at": "2026-11-29T17:28:12.339702+00:00",
+      "title": "klk",
+      "url": "https://clips.kick.com/clips/5e/clip_01M8MT7R079Y2W6Z5GFBZDBESX/master.m3u8",
+      "created_at": "2026-11-29T23:29:07.480318+00:00",
       "views": 1,
       "duration_seconds": 30,
       "rights_status": "unknown",
@@ -697,16 +612,186 @@
     }
   },
   {
-    "score": 47.32,
+    "score": 47.68,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8MJFCSHSKE439ZS45T91S35",
+      "source_id": "clip_01M8MT68KPN9P6B7FFQKQX87DJ",
+      "streamer": "RDJavi",
+      "title": "jajjajaaja",
+      "url": "https://clips.kick.com/clips/ea/clip_01M8MT68KPN9P6B7FFQKQX87DJ/master.m3u8",
+      "created_at": "2026-11-29T23:28:28.209436+00:00",
+      "views": 1,
+      "duration_seconds": 28,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
+      }
+    }
+  },
+  {
+    "score": 47.59,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MSX6R8F9G5HM1WPXJWB8DJ",
+      "streamer": "RDJavi",
+      "title": "duro",
+      "url": "https://clips.kick.com/clips/bf/clip_01M8MSX6R8F9G5HM1WPXJWB8DJ/master.m3u8",
+      "created_at": "2026-11-29T23:23:21.602404+00:00",
+      "views": 1,
+      "duration_seconds": 22,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
+      }
+    }
+  },
+  {
+    "score": 47.55,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MSR5GJK4VPWR57GY8QF93D",
+      "streamer": "RDJavi",
+      "title": "ohhj",
+      "url": "https://clips.kick.com/clips/85/clip_01M8MSR5GJK4VPWR57GY8QF93D/master.m3u8",
+      "created_at": "2026-11-29T23:21:12.325024+00:00",
+      "views": 1,
+      "duration_seconds": 45,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
+      }
+    }
+  },
+  {
+    "score": 47.4,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MJSEYX4TY32015NRZ602E7",
+      "streamer": "Peereira7",
+      "title": "ajajajaajaj",
+      "url": "https://clips.kick.com/clips/d0/clip_01M8MJSEYX4TY32015NRZ602E7/master.m3u8",
+      "created_at": "2026-11-29T21:19:06.890705+00:00",
+      "views": 5,
+      "duration_seconds": 40,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "peereira7"
+      }
+    }
+  },
+  {
+    "score": 47.09,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N79J3FE6NYGZ2X0EX3XBQ8",
+      "streamer": "WestCOL",
+      "title": "lacinverscionmasbirmal",
+      "url": "https://clips.kick.com/clips/b8/clip_01M8N79J3FE6NYGZ2X0EX3XBQ8/master.m3u8",
+      "created_at": "2026-11-30T03:18:23.817988+00:00",
+      "views": 1,
+      "duration_seconds": 67,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
+    "score": 47.08,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MJS3E5C14T2T3BPHCYEYQS",
+      "streamer": "Peereira7",
+      "title": "radio marruecos se despide",
+      "url": "https://clips.kick.com/clips/e1/clip_01M8MJS3E5C14T2T3BPHCYEYQS/master.m3u8",
+      "created_at": "2026-11-29T21:18:52.331281+00:00",
+      "views": 4,
+      "duration_seconds": 28,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "peereira7"
+      }
+    }
+  },
+  {
+    "score": 47.05,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N785HJVXQMW4N824QQCV28",
+      "streamer": "Spreen",
+      "title": "kjj",
+      "url": "https://clips.kick.com/clips/6c/clip_01M8N785HJVXQMW4N824QQCV28/master.m3u8",
+      "created_at": "2026-11-30T03:16:30.760122+00:00",
+      "views": 0,
+      "duration_seconds": 73,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "spreen"
+      }
+    }
+  },
+  {
+    "score": 47.03,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N74WGNYXKD6G1VPHYGKQ47",
       "streamer": "MrStivenTC",
-      "title": "clipsero",
-      "url": "https://clips.kick.com/clips/54/clip_01M8MJFCSHSKE439ZS45T91S35/playlist.m3u8",
-      "created_at": "2026-11-29T21:14:32.447977+00:00",
-      "views": 2,
-      "duration_seconds": 58,
+      "title": "westcol",
+      "url": "https://clips.kick.com/clips/33/clip_01M8N74WGNYXKD6G1VPHYGKQ47/playlist.m3u8",
+      "created_at": "2026-11-30T03:15:19.434639+00:00",
+      "views": 0,
+      "duration_seconds": 61,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 46.99,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N70QVYSF2PBTYPD1FQEE3P",
+      "streamer": "MrStivenTC",
+      "title": "jh",
+      "url": "https://clips.kick.com/clips/79/clip_01M8N70QVYSF2PBTYPD1FQEE3P/playlist.m3u8",
+      "created_at": "2026-11-30T03:13:17.728955+00:00",
+      "views": 0,
+      "duration_seconds": 60,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 46.96,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N6SF1MZS2VC1BGVFJQ3E2G",
+      "streamer": "MrStivenTC",
+      "title": "mirstiven",
+      "url": "https://clips.kick.com/clips/4e/clip_01M8N6SF1MZS2VC1BGVFJQ3E2G/playlist.m3u8",
+      "created_at": "2026-11-30T03:11:52.419011+00:00",
+      "views": 0,
+      "duration_seconds": 65,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "mrstiventc"
+      }
+    }
+  },
+  {
+    "score": 46.96,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N6ZE59KJ4YAZSGVKARRB2D",
+      "streamer": "MrStivenTC",
+      "title": "qq",
+      "url": "https://clips.kick.com/clips/0a/clip_01M8N6ZE59KJ4YAZSGVKARRB2D/playlist.m3u8",
+      "created_at": "2026-11-30T03:11:43.447582+00:00",
+      "views": 1,
+      "duration_seconds": 68,
       "rights_status": "unknown",
       "metadata": {
         "kick_slug": "mrstiventc"
@@ -731,6 +816,23 @@
     }
   },
   {
+    "score": 46.8,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N6FAKMPT47DS0A7ZMX7MKR",
+      "streamer": "WestCOL",
+      "title": "guillerseganaipone",
+      "url": "https://clips.kick.com/clips/06/clip_01M8N6FAKMPT47DS0A7ZMX7MKR/master.m3u8",
+      "created_at": "2026-11-30T03:03:58.039768+00:00",
+      "views": 1,
+      "duration_seconds": 62,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
     "score": 46.71,
     "candidate": {
       "source": "twitch",
@@ -739,7 +841,7 @@
       "title": "No, así no era JAJAJ",
       "url": "https://www.twitch.tv/rubius/clip/AverageGiftedBearRuleFive-U5skJN9u0bE22XJ8",
       "created_at": "2023-10-19T19:50:35+00:00",
-      "views": 268341,
+      "views": 268377,
       "duration_seconds": 25,
       "rights_status": "unknown",
       "metadata": {
@@ -756,7 +858,7 @@
       "title": "Forsen",
       "url": "https://www.twitch.tv/thegrefg/clip/AggressiveBumblingWeaselPMSTwin-xIlKRiQ-_TaYx4wL",
       "created_at": "2023-01-29T21:33:29+00:00",
-      "views": 264480,
+      "views": 264495,
       "duration_seconds": 27,
       "rights_status": "unknown",
       "metadata": {
@@ -799,6 +901,23 @@
     }
   },
   {
+    "score": 46.4,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MKFXFY3478DHBRDQEX6T07",
+      "streamer": "Peereira7",
+      "title": "pepe",
+      "url": "https://clips.kick.com/clips/97/clip_01M8MKFXFY3478DHBRDQEX6T07/master.m3u8",
+      "created_at": "2026-11-29T21:31:49.747301+00:00",
+      "views": 2,
+      "duration_seconds": 30,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "peereira7"
+      }
+    }
+  },
+  {
     "score": 46.34,
     "candidate": {
       "source": "twitch",
@@ -807,7 +926,7 @@
       "title": "🐇 🪐 Hola soy Ari, voy a estar jugando Tortilla y mas noche otra Ari me acompañara. Basicamente seriamos dos Aris.",
       "url": "https://www.twitch.tv/arigameplays/clip/GiantSuspiciousPassionfruitPartyTime-8S2OaE-X7JCC7kP4",
       "created_at": "2022-11-08T23:49:45+00:00",
-      "views": 216233,
+      "views": 216254,
       "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
@@ -824,7 +943,7 @@
       "title": "TortillaLand 2 Ep 7 || Van a pasar cositas",
       "url": "https://www.twitch.tv/auronplay/clip/HeartlessWildLampStinkyCheese-DjorYUPQRVXzcUWi",
       "created_at": "2022-08-21T18:16:55+00:00",
-      "views": 204488,
+      "views": 204495,
       "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
@@ -850,6 +969,23 @@
     }
   },
   {
+    "score": 46.06,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8N2AJ2Q4MX0E0EAZHX4VV91",
+      "streamer": "WestCOL",
+      "title": "hola westcol regalame un cel",
+      "url": "https://clips.kick.com/clips/b0/clip_01M8N2AJ2Q4MX0E0EAZHX4VV91/master.m3u8",
+      "created_at": "2026-11-30T01:52:19.342402+00:00",
+      "views": 2,
+      "duration_seconds": 62,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    }
+  },
+  {
     "score": 46.01,
     "candidate": {
       "source": "twitch",
@@ -858,7 +994,7 @@
       "title": "casi explota xD",
       "url": "https://www.twitch.tv/elmariana/clip/HonorableEnchantingBarracudaUnSane-Qf0atmRuFjU5YBMw",
       "created_at": "2024-01-30T04:16:01+00:00",
-      "views": 178981,
+      "views": 178997,
       "duration_seconds": 14,
       "rights_status": "unknown",
       "metadata": {
@@ -875,28 +1011,11 @@
       "title": "illop0rn ??? JAJAJAJ",
       "url": "https://www.twitch.tv/illojuan/clip/SolidKawaiiRavenJKanStyle-qxCFe3Ca0ZGDRTwA",
       "created_at": "2022-11-22T17:23:56+00:00",
-      "views": 177805,
+      "views": 177839,
       "duration_seconds": 27,
       "rights_status": "unknown",
       "metadata": {
         "creator_name": "morenokny"
-      }
-    }
-  },
-  {
-    "score": 45.99,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8MEQKRSEW7V9ZWS95XP2P70",
-      "streamer": "WestCOL",
-      "title": "qqq",
-      "url": "https://clips.kick.com/clips/1e/clip_01M8MEQKRSEW7V9ZWS95XP2P70/master.m3u8",
-      "created_at": "2026-11-29T20:08:04.994450+00:00",
-      "views": 2,
-      "duration_seconds": 62,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
       }
     }
   },
@@ -909,7 +1028,7 @@
       "title": "BLUE LABEL UN ELIXIR",
       "url": "https://www.twitch.tv/elxokas/clip/AttractiveHomelyLyrebirdBibleThump-knatoYWwqs6SY7Oa",
       "created_at": "2023-09-05T18:40:11+00:00",
-      "views": 169496,
+      "views": 169524,
       "duration_seconds": 19,
       "rights_status": "unknown",
       "metadata": {
@@ -926,7 +1045,7 @@
       "title": "EL MISMISIMO GOKU MODO ZEUS",
       "url": "https://www.twitch.tv/rubius/clip/NiceCrowdedTrout4Head-cEh0aivXX0kMiavt",
       "created_at": "2024-03-09T04:04:12+00:00",
-      "views": 169454,
+      "views": 169478,
       "duration_seconds": 25,
       "rights_status": "unknown",
       "metadata": {
@@ -935,87 +1054,19 @@
     }
   },
   {
-    "score": 45.87,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M0M483PDA0R2F2XXNS6K4B",
-      "streamer": "MrStivenTC",
-      "title": "des",
-      "url": "https://clips.kick.com/clips/83/clip_01M8M0M483PDA0R2F2XXNS6K4B/playlist.m3u8",
-      "created_at": "2026-11-29T16:01:45.609201+00:00",
-      "views": 1,
-      "duration_seconds": 15,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    }
-  },
-  {
-    "score": 45.85,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M0HQ4B5S3HC0FZEN7ANG3N",
-      "streamer": "MrStivenTC",
-      "title": "dse",
-      "url": "https://clips.kick.com/clips/41/clip_01M8M0HQ4B5S3HC0FZEN7ANG3N/playlist.m3u8",
-      "created_at": "2026-11-29T16:00:17.233449+00:00",
-      "views": 0,
-      "duration_seconds": 15,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    }
-  },
-  {
     "score": 45.82,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M8M0F4RKA9KAGVQ1NB4F4HDP",
-      "streamer": "MrStivenTC",
-      "title": "vvv",
-      "url": "https://clips.kick.com/clips/03/clip_01M8M0F4RKA9KAGVQ1NB4F4HDP/playlist.m3u8",
-      "created_at": "2026-11-29T15:58:51.670075+00:00",
+      "source_id": "clip_01M8MKTNDX26FX3KBJJVR1VBZ8",
+      "streamer": "Peereira7",
+      "title": "jajajja",
+      "url": "https://clips.kick.com/clips/39/clip_01M8MKTNDX26FX3KBJJVR1VBZ8/master.m3u8",
+      "created_at": "2026-11-29T21:38:55.781749+00:00",
       "views": 1,
-      "duration_seconds": 15,
+      "duration_seconds": 35,
       "rights_status": "unknown",
       "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    }
-  },
-  {
-    "score": 45.79,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M0AY6H6STEYZYEZW2VG7NP",
-      "streamer": "MrStivenTC",
-      "title": "hyg",
-      "url": "https://clips.kick.com/clips/01/clip_01M8M0AY6H6STEYZYEZW2VG7NP/playlist.m3u8",
-      "created_at": "2026-11-29T15:56:44.485294+00:00",
-      "views": 1,
-      "duration_seconds": 19,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    }
-  },
-  {
-    "score": 45.76,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M078KGZTB2M4JMB3VWTM2K",
-      "streamer": "MrStivenTC",
-      "title": "trf",
-      "url": "https://clips.kick.com/clips/9a/clip_01M8M078KGZTB2M4JMB3VWTM2K/playlist.m3u8",
-      "created_at": "2026-11-29T15:54:58.346245+00:00",
-      "views": 1,
-      "duration_seconds": 21,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
+        "kick_slug": "peereira7"
       }
     }
   },
@@ -1028,7 +1079,7 @@
       "title": "apagalo hoto",
       "url": "https://www.twitch.tv/rubius/clip/CrispySillyPlumageOSkomodo-JKTO3T3ggeGmBYkC",
       "created_at": "2024-09-28T21:00:38+00:00",
-      "views": 154604,
+      "views": 154627,
       "duration_seconds": 12,
       "rights_status": "unknown",
       "metadata": {
@@ -1045,28 +1096,11 @@
       "title": "Squid Craft Games 2 día 1",
       "url": "https://www.twitch.tv/auronplay/clip/SucculentWealthyWerewolfFreakinStinkin-W2wT2Of1Lie4xcLQ",
       "created_at": "2023-02-28T15:48:17+00:00",
-      "views": 153066,
+      "views": 153071,
       "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
         "creator_name": "janeterraa"
-      }
-    }
-  },
-  {
-    "score": 45.73,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M8M04FC41RPN7KFAEZAAF18H",
-      "streamer": "MrStivenTC",
-      "title": "ju",
-      "url": "https://clips.kick.com/clips/6d/clip_01M8M04FC41RPN7KFAEZAAF18H/playlist.m3u8",
-      "created_at": "2026-11-29T15:53:29.334451+00:00",
-      "views": 0,
-      "duration_seconds": 23,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
       }
     }
   },
@@ -1079,7 +1113,7 @@
       "title": "Learning english because of the new viewers",
       "url": "https://www.twitch.tv/illojuan/clip/BoredBetterEaglePMSTwin",
       "created_at": "2021-01-19T14:57:44+00:00",
-      "views": 152544,
+      "views": 152564,
       "duration_seconds": 14,
       "rights_status": "unknown",
       "metadata": {
@@ -1096,7 +1130,7 @@
       "title": "EL TOP 15 DE LOS SQUID GAME HABLANDO Y JUGANDO COSAS",
       "url": "https://www.twitch.tv/juansguarnizo/clip/CuteAgitatedWatermelonM4xHeh-fPYRTiwCtAmNSKRp",
       "created_at": "2022-01-26T18:08:13+00:00",
-      "views": 150809,
+      "views": 150813,
       "duration_seconds": 27,
       "rights_status": "unknown",
       "metadata": {
@@ -1113,7 +1147,7 @@
       "title": "MIZKIF IN GREFG EVENT",
       "url": "https://www.twitch.tv/thegrefg/clip/HumbleHandsomeLettuceFloof-iOu-dT0OUxLgy_b6",
       "created_at": "2022-01-17T18:19:47+00:00",
-      "views": 149604,
+      "views": 149610,
       "duration_seconds": 16,
       "rights_status": "unknown",
       "metadata": {
@@ -1130,7 +1164,7 @@
       "title": "💥 DÍA MUY GORDO 💥 - GTA 6 LEAKEADO, DROP DE OG'S Y VUELVEN LOS SIMS 1, DOMINGO DE RESURRECCIÓN 💦",
       "url": "https://www.twitch.tv/illojuan/clip/PeacefulPlausibleSalamanderCeilingCat-TiJzXnd5jXdIA_Ye",
       "created_at": "2022-09-18T15:55:57+00:00",
-      "views": 147191,
+      "views": 147211,
       "duration_seconds": 39,
       "rights_status": "unknown",
       "metadata": {
@@ -1164,7 +1198,7 @@
       "title": "El timing",
       "url": "https://www.twitch.tv/illojuan/clip/ShyAffluentCobblerMau5-l6GTgwxnEszTPPLo",
       "created_at": "2023-05-21T17:20:31+00:00",
-      "views": 143733,
+      "views": 143747,
       "duration_seconds": 31,
       "rights_status": "unknown",
       "metadata": {
@@ -1181,11 +1215,28 @@
       "title": ".",
       "url": "https://www.twitch.tv/rubius/clip/FlirtySarcasticPartridgeLitty-K1gpzZ6SiF9bH9mD",
       "created_at": "2023-10-19T20:18:43+00:00",
-      "views": 142108,
+      "views": 142128,
       "duration_seconds": 47,
       "rights_status": "unknown",
       "metadata": {
         "creator_name": "pauexpo"
+      }
+    }
+  },
+  {
+    "score": 45.58,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MGH2MPM6QF1KNB05QBNN4T",
+      "streamer": "RDJavi",
+      "title": "jjajajajaj",
+      "url": "https://clips.kick.com/clips/bd/clip_01M8MGH2MPM6QF1KNB05QBNN4T/master.m3u8",
+      "created_at": "2026-11-29T20:40:16.251470+00:00",
+      "views": 2,
+      "duration_seconds": 30,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "rdjavi"
       }
     }
   },
@@ -1215,7 +1266,7 @@
       "title": "ay rubius, no seas malo",
       "url": "https://www.twitch.tv/rubius/clip/NeighborlyDeliciousEggMingLee-Y_z5Yg7-gH4x523f",
       "created_at": "2023-11-11T19:17:28+00:00",
-      "views": 137068,
+      "views": 137083,
       "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
@@ -1232,7 +1283,7 @@
       "title": "Troleada histórica con Pedri",
       "url": "https://www.twitch.tv/ibai/clip/ConcernedSucculentElephantBudBlast-cRQe7gxVC9zW0cu9",
       "created_at": "2024-01-02T18:59:06+00:00",
-      "views": 134616,
+      "views": 134617,
       "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
@@ -1249,7 +1300,7 @@
       "title": "LA Berenjena JAJAJAJA",
       "url": "https://www.twitch.tv/auronplay/clip/BetterGrotesquePigeonBrokeBack-J_y4ojrgeqDpag_n",
       "created_at": "2023-11-13T16:34:23+00:00",
-      "views": 134319,
+      "views": 134327,
       "duration_seconds": 55,
       "rights_status": "unknown",
       "metadata": {
@@ -1266,7 +1317,7 @@
       "title": "PERDON, PERDON! (bis)",
       "url": "https://www.twitch.tv/illojuan/clip/BrainySmoothSashimiPeteZarollTie",
       "created_at": "2021-01-06T20:24:49+00:00",
-      "views": 132596,
+      "views": 132604,
       "duration_seconds": 17,
       "rights_status": "unknown",
       "metadata": {
@@ -1283,7 +1334,7 @@
       "title": "JOSE EATS WASABI",
       "url": "https://www.twitch.tv/willito/clip/AffluentSparklyRutabagaM4xHeh-pTv-74BFkw7AsVr-",
       "created_at": "2024-01-06T08:24:00+00:00",
-      "views": 131374,
+      "views": 131375,
       "duration_seconds": 33,
       "rights_status": "unknown",
       "metadata": {
@@ -1317,7 +1368,7 @@
       "title": "clip pa edit 4",
       "url": "https://www.twitch.tv/arigameplays/clip/SmilingSaltyHawkBatChest-YdJW-KIhN4sO6NBT",
       "created_at": "2022-01-30T19:24:00+00:00",
-      "views": 125819,
+      "views": 125834,
       "duration_seconds": 15,
       "rights_status": "unknown",
       "metadata": {
@@ -1334,7 +1385,7 @@
       "title": "💙 ¡ESLAND A STREAMER DEL AÑO EN MÉXICO 2022! 💙",
       "url": "https://www.twitch.tv/thegrefg/clip/RacyAmericanTriangleNotLikeThis-Rsg-x1qtsttnQ0Eg",
       "created_at": "2023-01-29T23:58:09+00:00",
-      "views": 122893,
+      "views": 122898,
       "duration_seconds": 43,
       "rights_status": "unknown",
       "metadata": {
@@ -1351,7 +1402,7 @@
       "title": "if rubius read this vi von zulul and has to vip csinhache",
       "url": "https://www.twitch.tv/rubius/clip/StrangeTameSlothNerfRedBlaster-iZCuvULCRjCdQyWA",
       "created_at": "2021-05-27T18:47:03+00:00",
-      "views": 121722,
+      "views": 121729,
       "duration_seconds": 25,
       "rights_status": "unknown",
       "metadata": {
@@ -1385,7 +1436,7 @@
       "title": "IlloJuan Tells viewer how to help step sister",
       "url": "https://www.twitch.tv/illojuan/clip/WimpyInventiveLasagnaVoHiYo",
       "created_at": "2021-01-18T16:56:53+00:00",
-      "views": 119913,
+      "views": 119923,
       "duration_seconds": 37,
       "rights_status": "unknown",
       "metadata": {
@@ -1402,7 +1453,7 @@
       "title": "e",
       "url": "https://www.twitch.tv/arigameplays/clip/ScaryObeseTapirPraiseIt-96tnbyxSCYH9SrsD",
       "created_at": "2024-04-24T22:20:51+00:00",
-      "views": 118869,
+      "views": 118883,
       "duration_seconds": 17,
       "rights_status": "unknown",
       "metadata": {
@@ -1419,7 +1470,7 @@
       "title": "TortillaLand 2 #1 || VUELVE AURON CUBITO",
       "url": "https://www.twitch.tv/auronplay/clip/AttractiveTastyMouseLitFam-zQIqktFBB85JVjUO",
       "created_at": "2022-08-14T19:41:12+00:00",
-      "views": 118534,
+      "views": 118538,
       "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
@@ -1436,7 +1487,7 @@
       "title": "MI PRIMER DÍA COMO CHICO KARMALAND 😎 - KARMALVND #1",
       "url": "https://www.twitch.tv/illojuan/clip/DarlingSpotlessBeaverTwitchRaid-ERHmkC80sFABclZl",
       "created_at": "2022-07-09T16:34:39+00:00",
-      "views": 115021,
+      "views": 115030,
       "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
@@ -1453,7 +1504,7 @@
       "title": "Sobre la velada",
       "url": "https://www.twitch.tv/illojuan/clip/ResoluteCrazyPuffinKippa-c654U_-7pkOXtgbj",
       "created_at": "2023-05-26T19:33:03+00:00",
-      "views": 113919,
+      "views": 113925,
       "duration_seconds": 18,
       "rights_status": "unknown",
       "metadata": {
@@ -1504,11 +1555,28 @@
       "title": "mvp pio",
       "url": "https://www.twitch.tv/thegrefg/clip/VastAwkwardQuailTheTarFu-30iQ6fUdjRp_9JIZ",
       "created_at": "2023-09-23T19:15:53+00:00",
-      "views": 111055,
+      "views": 111061,
       "duration_seconds": 47,
       "rights_status": "unknown",
       "metadata": {
         "creator_name": "andrea__tamargo"
+      }
+    }
+  },
+  {
+    "score": 45.16,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M8MHJG8VKZPZTX6V1GAKWQ6F",
+      "streamer": "Peereira7",
+      "title": "pereira confunde a la traductora con dafnevicente",
+      "url": "https://clips.kick.com/clips/f8/clip_01M8MHJG8VKZPZTX6V1GAKWQ6F/master.m3u8",
+      "created_at": "2026-11-29T20:58:32.304697+00:00",
+      "views": 1,
+      "duration_seconds": 13,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "peereira7"
       }
     }
   },
@@ -1538,7 +1606,7 @@
       "title": "🐇 🪐 EXTENDIBLE + DORMISTREAM | LIMITE 24 HORAS + HORAS DE SUEÑO | YA NO HAY ZINGS POR HOY",
       "url": "https://www.twitch.tv/arigameplays/clip/LaconicTubularHamburgerYouDontSay-zICz42Ia-0uQZ3mI",
       "created_at": "2022-11-10T07:26:01+00:00",
-      "views": 107383,
+      "views": 107398,
       "duration_seconds": 26,
       "rights_status": "unknown",
       "metadata": {
@@ -1623,79 +1691,11 @@
       "title": "they don't make this kind of games anymore",
       "url": "https://www.twitch.tv/illojuan/clip/FurtiveBitterGrouseDBstyle-KZCLUiFw2vc-9y40",
       "created_at": "2021-12-30T16:06:30+00:00",
-      "views": 103264,
+      "views": 103271,
       "duration_seconds": 30,
       "rights_status": "unknown",
       "metadata": {
         "creator_name": "femboytwinky"
-      }
-    }
-  },
-  {
-    "score": 45.03,
-    "candidate": {
-      "source": "twitch",
-      "source_id": "IntelligentTenuousBillDoritosChip-iUY-q5uARseG0ewc",
-      "streamer": "AriGameplays",
-      "title": "Hard!",
-      "url": "https://www.twitch.tv/arigameplays/clip/IntelligentTenuousBillDoritosChip-iUY-q5uARseG0ewc",
-      "created_at": "2022-06-16T18:31:24+00:00",
-      "views": 101674,
-      "duration_seconds": 28,
-      "rights_status": "unknown",
-      "metadata": {
-        "creator_name": "carlitoosway"
-      }
-    }
-  },
-  {
-    "score": 44.97,
-    "candidate": {
-      "source": "twitch",
-      "source_id": "HyperTangentialWalrusWOOP-y88QH1G8mTzQz1KK",
-      "streamer": "Ibai",
-      "title": "rivers surprise",
-      "url": "https://www.twitch.tv/ibai/clip/HyperTangentialWalrusWOOP-y88QH1G8mTzQz1KK",
-      "created_at": "2023-07-01T21:15:17+00:00",
-      "views": 98564,
-      "duration_seconds": 42,
-      "rights_status": "unknown",
-      "metadata": {
-        "creator_name": "rockmetommyboy"
-      }
-    }
-  },
-  {
-    "score": 44.94,
-    "candidate": {
-      "source": "twitch",
-      "source_id": "TsundereSmoggyRaccoonPermaSmug-zUq7va1zP5OLv98f",
-      "streamer": "IlloJuan",
-      "title": "gta 6 borrado",
-      "url": "https://www.twitch.tv/illojuan/clip/TsundereSmoggyRaccoonPermaSmug-zUq7va1zP5OLv98f",
-      "created_at": "2026-11-18T23:02:09+00:00",
-      "views": 96454,
-      "duration_seconds": 23,
-      "rights_status": "unknown",
-      "metadata": {
-        "creator_name": "Clober"
-      }
-    }
-  },
-  {
-    "score": 44.92,
-    "candidate": {
-      "source": "twitch",
-      "source_id": "ColorfulIronicOstrichStinkyCheese-F4408KsyyEz15-_4",
-      "streamer": "IlloJuan",
-      "title": "WTF???!!!",
-      "url": "https://www.twitch.tv/illojuan/clip/ColorfulIronicOstrichStinkyCheese-F4408KsyyEz15-_4",
-      "created_at": "2023-05-28T18:41:06+00:00",
-      "views": 1697138,
-      "duration_seconds": 8,
-      "rights_status": "unknown",
-      "metadata": {
-        "creator_name": "sneezenyawn"
       }
     }
   }
