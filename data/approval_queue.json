@@ -1,16 +1,90 @@
 [
   {
     "status": "pending_approval",
-    "score": 53.34,
+    "score": 53.87,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M9S07JW05JWNSRJSCRR64GE6",
+      "source_id": "clip_01M9THP4TXRKVSSNC76XSB1ZT2",
       "streamer": "WestCOL",
-      "title": "..",
-      "url": "https://clips.kick.com/clips/d2/clip_01M9S07JW05JWNSRJSCRR64GE6/master.m3u8",
-      "created_at": "2026-12-14T00:46:38.882343+00:00",
+      "title": "clips",
+      "url": "https://clips.kick.com/clips/fc/clip_01M9THP4TXRKVSSNC76XSB1ZT2/master.m3u8",
+      "created_at": "2026-12-14T15:11:26.234804+00:00",
+      "views": 6,
+      "duration_seconds": 34,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    },
+    "content_plan": {
+      "source": "kick",
+      "source_url": "https://clips.kick.com/clips/fc/clip_01M9THP4TXRKVSSNC76XSB1ZT2/master.m3u8",
+      "streamer": "WestCOL",
+      "hook": "No vas a creer lo que pasó con WestCOL.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: clips. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
+      "title": "clips",
+      "description": "Momento destacado de WestCOL. clips.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "hashtags": [
+        "#Shorts",
+        "#Viral",
+        "#WestCOL",
+        "#Streamer"
+      ],
+      "aspect_ratio": "9:16",
+      "target_duration_seconds": 45,
+      "approval_required": true
+    }
+  },
+  {
+    "status": "pending_approval",
+    "score": 53.3,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M9THR6YX6WH3E36WK9TTQ0TD",
+      "streamer": "WestCOL",
+      "title": "lips",
+      "url": "https://clips.kick.com/clips/86/clip_01M9THR6YX6WH3E36WK9TTQ0TD/master.m3u8",
+      "created_at": "2026-12-14T15:11:54.922727+00:00",
+      "views": 4,
+      "duration_seconds": 36,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    },
+    "content_plan": {
+      "source": "kick",
+      "source_url": "https://clips.kick.com/clips/86/clip_01M9THR6YX6WH3E36WK9TTQ0TD/master.m3u8",
+      "streamer": "WestCOL",
+      "hook": "No vas a creer lo que pasó con WestCOL.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: lips. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
+      "title": "lips",
+      "description": "Momento destacado de WestCOL. lips.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "hashtags": [
+        "#Shorts",
+        "#Viral",
+        "#WestCOL",
+        "#Streamer"
+      ],
+      "aspect_ratio": "9:16",
+      "target_duration_seconds": 45,
+      "approval_required": true
+    }
+  },
+  {
+    "status": "pending_approval",
+    "score": 53.09,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M9TJ6P4JJFYG5T45FJMAE7CM",
+      "streamer": "WestCOL",
+      "title": "mi bro y yo",
+      "url": "https://clips.kick.com/clips/f8/clip_01M9TJ6P4JJFYG5T45FJMAE7CM/master.m3u8",
+      "created_at": "2026-12-14T15:20:35.926135+00:00",
       "views": 3,
-      "duration_seconds": 17,
+      "duration_seconds": 38,
       "rights_status": "unknown",
       "metadata": {
         "kick_slug": "westcol"
@@ -18,13 +92,198 @@
     },
     "content_plan": {
       "source": "kick",
-      "source_url": "https://clips.kick.com/clips/d2/clip_01M9S07JW05JWNSRJSCRR64GE6/master.m3u8",
+      "source_url": "https://clips.kick.com/clips/f8/clip_01M9TJ6P4JJFYG5T45FJMAE7CM/master.m3u8",
       "streamer": "WestCOL",
       "hook": "No vas a creer lo que pasó con WestCOL.",
-      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: ... La reacción y el contexto son lo que hacen que este momento destaque.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: mi bro y yo. La reacción y el contexto son lo que hacen que este momento destaque.",
       "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "..",
-      "description": "Momento destacado de WestCOL. ...\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "title": "mi bro y yo",
+      "description": "Momento destacado de WestCOL. mi bro y yo.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "hashtags": [
+        "#Shorts",
+        "#Viral",
+        "#WestCOL",
+        "#Streamer"
+      ],
+      "aspect_ratio": "9:16",
+      "target_duration_seconds": 45,
+      "approval_required": true
+    }
+  },
+  {
+    "status": "pending_approval",
+    "score": 52.81,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M9TFFC2XGEXQ2291E800H53E",
+      "streamer": "WestCOL",
+      "title": "jajaja",
+      "url": "https://clips.kick.com/clips/ec/clip_01M9TFFC2XGEXQ2291E800H53E/master.m3u8",
+      "created_at": "2026-12-14T14:32:14.405122+00:00",
+      "views": 5,
+      "duration_seconds": 21,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    },
+    "content_plan": {
+      "source": "kick",
+      "source_url": "https://clips.kick.com/clips/ec/clip_01M9TFFC2XGEXQ2291E800H53E/master.m3u8",
+      "streamer": "WestCOL",
+      "hook": "No vas a creer lo que pasó con WestCOL.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: jajaja. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
+      "title": "jajaja",
+      "description": "Momento destacado de WestCOL. jajaja.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "hashtags": [
+        "#Shorts",
+        "#Viral",
+        "#WestCOL",
+        "#Streamer"
+      ],
+      "aspect_ratio": "9:16",
+      "target_duration_seconds": 45,
+      "approval_required": true
+    }
+  },
+  {
+    "status": "pending_approval",
+    "score": 52.73,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M9TF7PJSCNHVK6H2SZX9E295",
+      "streamer": "WestCOL",
+      "title": "ajajajja",
+      "url": "https://clips.kick.com/clips/7b/clip_01M9TF7PJSCNHVK6H2SZX9E295/master.m3u8",
+      "created_at": "2026-12-14T14:28:07.674023+00:00",
+      "views": 5,
+      "duration_seconds": 18,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    },
+    "content_plan": {
+      "source": "kick",
+      "source_url": "https://clips.kick.com/clips/7b/clip_01M9TF7PJSCNHVK6H2SZX9E295/master.m3u8",
+      "streamer": "WestCOL",
+      "hook": "No vas a creer lo que pasó con WestCOL.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: ajajajja. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
+      "title": "ajajajja",
+      "description": "Momento destacado de WestCOL. ajajajja.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "hashtags": [
+        "#Shorts",
+        "#Viral",
+        "#WestCOL",
+        "#Streamer"
+      ],
+      "aspect_ratio": "9:16",
+      "target_duration_seconds": 45,
+      "approval_required": true
+    }
+  },
+  {
+    "status": "pending_approval",
+    "score": 52.61,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M9TEX3XR9SZZBWQJP23H8CVS",
+      "streamer": "WestCOL",
+      "title": "ghgfhghg",
+      "url": "https://clips.kick.com/clips/81/clip_01M9TEX3XR9SZZBWQJP23H8CVS/master.m3u8",
+      "created_at": "2026-12-14T14:22:16.587545+00:00",
+      "views": 5,
+      "duration_seconds": 34,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    },
+    "content_plan": {
+      "source": "kick",
+      "source_url": "https://clips.kick.com/clips/81/clip_01M9TEX3XR9SZZBWQJP23H8CVS/master.m3u8",
+      "streamer": "WestCOL",
+      "hook": "No vas a creer lo que pasó con WestCOL.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: ghgfhghg. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
+      "title": "ghgfhghg",
+      "description": "Momento destacado de WestCOL. ghgfhghg.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "hashtags": [
+        "#Shorts",
+        "#Viral",
+        "#WestCOL",
+        "#Streamer"
+      ],
+      "aspect_ratio": "9:16",
+      "target_duration_seconds": 45,
+      "approval_required": true
+    }
+  },
+  {
+    "status": "pending_approval",
+    "score": 52.39,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M9TG9BXK2XG43E8RPWDZ60NC",
+      "streamer": "WestCOL",
+      "title": ".",
+      "url": "https://clips.kick.com/clips/41/clip_01M9TG9BXK2XG43E8RPWDZ60NC/master.m3u8",
+      "created_at": "2026-12-14T14:46:18.906167+00:00",
+      "views": 3,
+      "duration_seconds": 47,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    },
+    "content_plan": {
+      "source": "kick",
+      "source_url": "https://clips.kick.com/clips/41/clip_01M9TG9BXK2XG43E8RPWDZ60NC/master.m3u8",
+      "streamer": "WestCOL",
+      "hook": "No vas a creer lo que pasó con WestCOL.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: .. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
+      "title": ".",
+      "description": "Momento destacado de WestCOL. ..\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "hashtags": [
+        "#Shorts",
+        "#Viral",
+        "#WestCOL",
+        "#Streamer"
+      ],
+      "aspect_ratio": "9:16",
+      "target_duration_seconds": 45,
+      "approval_required": true
+    }
+  },
+  {
+    "status": "pending_approval",
+    "score": 52.3,
+    "candidate": {
+      "source": "kick",
+      "source_id": "clip_01M9THDKMWS2SSJ2GQ5WJ48EF1",
+      "streamer": "WestCOL",
+      "title": "clips",
+      "url": "https://clips.kick.com/clips/0c/clip_01M9THDKMWS2SSJ2GQ5WJ48EF1/master.m3u8",
+      "created_at": "2026-12-14T15:06:32.899490+00:00",
+      "views": 2,
+      "duration_seconds": 18,
+      "rights_status": "unknown",
+      "metadata": {
+        "kick_slug": "westcol"
+      }
+    },
+    "content_plan": {
+      "source": "kick",
+      "source_url": "https://clips.kick.com/clips/0c/clip_01M9THDKMWS2SSJ2GQ5WJ48EF1/master.m3u8",
+      "streamer": "WestCOL",
+      "hook": "No vas a creer lo que pasó con WestCOL.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: clips. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
+      "title": "clips",
+      "description": "Momento destacado de WestCOL. clips.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
       "hashtags": [
         "#Shorts",
         "#Viral",
@@ -41,48 +300,11 @@
     "score": 52.2,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M9S0DBCC43NTFA80427KP4QH",
+      "source_id": "clip_01M9TK3CTRBWXYBW2TM5XY17C3",
       "streamer": "WestCOL",
-      "title": "ajaja",
-      "url": "https://clips.kick.com/clips/d0/clip_01M9S0DBCC43NTFA80427KP4QH/master.m3u8",
-      "created_at": "2026-12-14T00:49:41.538714+00:00",
-      "views": 0,
-      "duration_seconds": 46,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    },
-    "content_plan": {
-      "source": "kick",
-      "source_url": "https://clips.kick.com/clips/d0/clip_01M9S0DBCC43NTFA80427KP4QH/master.m3u8",
-      "streamer": "WestCOL",
-      "hook": "No vas a creer lo que pasó con WestCOL.",
-      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: ajaja. La reacción y el contexto son lo que hacen que este momento destaque.",
-      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "ajaja",
-      "description": "Momento destacado de WestCOL. ajaja.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
-      "hashtags": [
-        "#Shorts",
-        "#Viral",
-        "#WestCOL",
-        "#Streamer"
-      ],
-      "aspect_ratio": "9:16",
-      "target_duration_seconds": 45,
-      "approval_required": true
-    }
-  },
-  {
-    "status": "pending_approval",
-    "score": 52.2,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M9S09S7GYQVCWRERD4BX9017",
-      "streamer": "WestCOL",
-      "title": "cantante",
-      "url": "https://clips.kick.com/clips/6e/clip_01M9S09S7GYQVCWRERD4BX9017/master.m3u8",
-      "created_at": "2026-12-14T00:49:36.143909+00:00",
+      "title": "yo salgo",
+      "url": "https://clips.kick.com/clips/b6/clip_01M9TK3CTRBWXYBW2TM5XY17C3/master.m3u8",
+      "created_at": "2026-12-14T15:35:48.958233+00:00",
       "views": 0,
       "duration_seconds": 30,
       "rights_status": "unknown",
@@ -92,13 +314,13 @@
     },
     "content_plan": {
       "source": "kick",
-      "source_url": "https://clips.kick.com/clips/6e/clip_01M9S09S7GYQVCWRERD4BX9017/master.m3u8",
+      "source_url": "https://clips.kick.com/clips/b6/clip_01M9TK3CTRBWXYBW2TM5XY17C3/master.m3u8",
       "streamer": "WestCOL",
       "hook": "No vas a creer lo que pasó con WestCOL.",
-      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: cantante. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: yo salgo. La reacción y el contexto son lo que hacen que este momento destaque.",
       "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "cantante",
-      "description": "Momento destacado de WestCOL. cantante.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "title": "yo salgo",
+      "description": "Momento destacado de WestCOL. yo salgo.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
       "hashtags": [
         "#Shorts",
         "#Viral",
@@ -112,16 +334,16 @@
   },
   {
     "status": "pending_approval",
-    "score": 52.2,
+    "score": 52.04,
     "candidate": {
       "source": "kick",
-      "source_id": "clip_01M9S0CWA84NWXHHPK5G5B68TX",
+      "source_id": "clip_01M9TJKZQPFPKSKJA446SCPWD9",
       "streamer": "WestCOL",
-      "title": "jaja",
-      "url": "https://clips.kick.com/clips/27/clip_01M9S0CWA84NWXHHPK5G5B68TX/master.m3u8",
-      "created_at": "2026-12-14T00:49:24.560302+00:00",
-      "views": 0,
-      "duration_seconds": 47,
+      "title": "rey",
+      "url": "https://clips.kick.com/clips/fa/clip_01M9TJKZQPFPKSKJA446SCPWD9/master.m3u8",
+      "created_at": "2026-12-14T15:28:07.633100+00:00",
+      "views": 1,
+      "duration_seconds": 36,
       "rights_status": "unknown",
       "metadata": {
         "kick_slug": "westcol"
@@ -129,235 +351,13 @@
     },
     "content_plan": {
       "source": "kick",
-      "source_url": "https://clips.kick.com/clips/27/clip_01M9S0CWA84NWXHHPK5G5B68TX/master.m3u8",
+      "source_url": "https://clips.kick.com/clips/fa/clip_01M9TJKZQPFPKSKJA446SCPWD9/master.m3u8",
       "streamer": "WestCOL",
       "hook": "No vas a creer lo que pasó con WestCOL.",
-      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: jaja. La reacción y el contexto son lo que hacen que este momento destaque.",
+      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: rey. La reacción y el contexto son lo que hacen que este momento destaque.",
       "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "jaja",
-      "description": "Momento destacado de WestCOL. jaja.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
-      "hashtags": [
-        "#Shorts",
-        "#Viral",
-        "#WestCOL",
-        "#Streamer"
-      ],
-      "aspect_ratio": "9:16",
-      "target_duration_seconds": 45,
-      "approval_required": true
-    }
-  },
-  {
-    "status": "pending_approval",
-    "score": 52.19,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M9S0CP2G7B1NNN7QCM38S4E5",
-      "streamer": "WestCOL",
-      "title": "nb",
-      "url": "https://clips.kick.com/clips/4c/clip_01M9S0CP2G7B1NNN7QCM38S4E5/master.m3u8",
-      "created_at": "2026-12-14T00:49:14.105839+00:00",
-      "views": 0,
-      "duration_seconds": 33,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    },
-    "content_plan": {
-      "source": "kick",
-      "source_url": "https://clips.kick.com/clips/4c/clip_01M9S0CP2G7B1NNN7QCM38S4E5/master.m3u8",
-      "streamer": "WestCOL",
-      "hook": "No vas a creer lo que pasó con WestCOL.",
-      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: nb. La reacción y el contexto son lo que hacen que este momento destaque.",
-      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "nb",
-      "description": "Momento destacado de WestCOL. nb.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
-      "hashtags": [
-        "#Shorts",
-        "#Viral",
-        "#WestCOL",
-        "#Streamer"
-      ],
-      "aspect_ratio": "9:16",
-      "target_duration_seconds": 45,
-      "approval_required": true
-    }
-  },
-  {
-    "status": "pending_approval",
-    "score": 52.19,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M9S0BQZ3ZGVQH74MJSP4MAK4",
-      "streamer": "MrStivenTC",
-      "title": "543",
-      "url": "https://clips.kick.com/clips/b1/clip_01M9S0BQZ3ZGVQH74MJSP4MAK4/master.m3u8",
-      "created_at": "2026-12-14T00:49:13.401485+00:00",
-      "views": 0,
-      "duration_seconds": 31,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    },
-    "content_plan": {
-      "source": "kick",
-      "source_url": "https://clips.kick.com/clips/b1/clip_01M9S0BQZ3ZGVQH74MJSP4MAK4/master.m3u8",
-      "streamer": "MrStivenTC",
-      "hook": "No vas a creer lo que pasó con MrStivenTC.",
-      "narration": "Este momento de MrStivenTC está llamando la atención. El clip muestra: 543. La reacción y el contexto son lo que hacen que este momento destaque.",
-      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "543",
-      "description": "Momento destacado de MrStivenTC. 543.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #MrStivenTC #Streamer",
-      "hashtags": [
-        "#Shorts",
-        "#Viral",
-        "#MrStivenTC",
-        "#Streamer"
-      ],
-      "aspect_ratio": "9:16",
-      "target_duration_seconds": 45,
-      "approval_required": true
-    }
-  },
-  {
-    "status": "pending_approval",
-    "score": 52.19,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M9S0C4HF4H288VCFJNAY1V3Z",
-      "streamer": "WestCOL",
-      "title": "jajajaja",
-      "url": "https://clips.kick.com/clips/27/clip_01M9S0C4HF4H288VCFJNAY1V3Z/master.m3u8",
-      "created_at": "2026-12-14T00:49:01.631504+00:00",
-      "views": 0,
-      "duration_seconds": 50,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    },
-    "content_plan": {
-      "source": "kick",
-      "source_url": "https://clips.kick.com/clips/27/clip_01M9S0C4HF4H288VCFJNAY1V3Z/master.m3u8",
-      "streamer": "WestCOL",
-      "hook": "No vas a creer lo que pasó con WestCOL.",
-      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: jajajaja. La reacción y el contexto son lo que hacen que este momento destaque.",
-      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "jajajaja",
-      "description": "Momento destacado de WestCOL. jajajaja.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
-      "hashtags": [
-        "#Shorts",
-        "#Viral",
-        "#WestCOL",
-        "#Streamer"
-      ],
-      "aspect_ratio": "9:16",
-      "target_duration_seconds": 45,
-      "approval_required": true
-    }
-  },
-  {
-    "status": "pending_approval",
-    "score": 52.18,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M9S0BWVW0X43Z2M6Y3QZ6E9D",
-      "streamer": "WestCOL",
-      "title": "epa",
-      "url": "https://clips.kick.com/clips/25/clip_01M9S0BWVW0X43Z2M6Y3QZ6E9D/master.m3u8",
-      "created_at": "2026-12-14T00:48:52.466917+00:00",
-      "views": 0,
-      "duration_seconds": 33,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    },
-    "content_plan": {
-      "source": "kick",
-      "source_url": "https://clips.kick.com/clips/25/clip_01M9S0BWVW0X43Z2M6Y3QZ6E9D/master.m3u8",
-      "streamer": "WestCOL",
-      "hook": "No vas a creer lo que pasó con WestCOL.",
-      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: epa. La reacción y el contexto son lo que hacen que este momento destaque.",
-      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "epa",
-      "description": "Momento destacado de WestCOL. epa.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
-      "hashtags": [
-        "#Shorts",
-        "#Viral",
-        "#WestCOL",
-        "#Streamer"
-      ],
-      "aspect_ratio": "9:16",
-      "target_duration_seconds": 45,
-      "approval_required": true
-    }
-  },
-  {
-    "status": "pending_approval",
-    "score": 52.18,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M9S09QVKAJ60E99YGNAQ3QQF",
-      "streamer": "MrStivenTC",
-      "title": "si",
-      "url": "https://clips.kick.com/clips/fe/clip_01M9S09QVKAJ60E99YGNAQ3QQF/master.m3u8",
-      "created_at": "2026-12-14T00:48:43.922950+00:00",
-      "views": 0,
-      "duration_seconds": 39,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "mrstiventc"
-      }
-    },
-    "content_plan": {
-      "source": "kick",
-      "source_url": "https://clips.kick.com/clips/fe/clip_01M9S09QVKAJ60E99YGNAQ3QQF/master.m3u8",
-      "streamer": "MrStivenTC",
-      "hook": "No vas a creer lo que pasó con MrStivenTC.",
-      "narration": "Este momento de MrStivenTC está llamando la atención. El clip muestra: si. La reacción y el contexto son lo que hacen que este momento destaque.",
-      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "si",
-      "description": "Momento destacado de MrStivenTC. si.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #MrStivenTC #Streamer",
-      "hashtags": [
-        "#Shorts",
-        "#Viral",
-        "#MrStivenTC",
-        "#Streamer"
-      ],
-      "aspect_ratio": "9:16",
-      "target_duration_seconds": 45,
-      "approval_required": true
-    }
-  },
-  {
-    "status": "pending_approval",
-    "score": 52.17,
-    "candidate": {
-      "source": "kick",
-      "source_id": "clip_01M9S090QNWC3N0CSAFWP9337Q",
-      "streamer": "WestCOL",
-      "title": "El q nos sacra de la pobreza",
-      "url": "https://clips.kick.com/clips/ad/clip_01M9S090QNWC3N0CSAFWP9337Q/master.m3u8",
-      "created_at": "2026-12-14T00:47:58.218534+00:00",
-      "views": 0,
-      "duration_seconds": 39,
-      "rights_status": "unknown",
-      "metadata": {
-        "kick_slug": "westcol"
-      }
-    },
-    "content_plan": {
-      "source": "kick",
-      "source_url": "https://clips.kick.com/clips/ad/clip_01M9S090QNWC3N0CSAFWP9337Q/master.m3u8",
-      "streamer": "WestCOL",
-      "hook": "No vas a creer lo que pasó con WestCOL.",
-      "narration": "Este momento de WestCOL está llamando la atención. El clip muestra: El q nos sacra de la pobreza. La reacción y el contexto son lo que hacen que este momento destaque.",
-      "cta": "¿Tú cómo habrías reaccionado? Déjalo en los comentarios.",
-      "title": "El q nos sacra de la pobreza",
-      "description": "Momento destacado de WestCOL. El q nos sacra de la pobreza.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
+      "title": "rey",
+      "description": "Momento destacado de WestCOL. rey.\n\nContenido preparado con edición y comentario original. La publicación requiere aprobación antes de salir.\n\n#Shorts #Viral #WestCOL #Streamer",
       "hashtags": [
         "#Shorts",
         "#Viral",
